@@ -303,7 +303,7 @@ function Workspace() {
   const teamQuery = useQuery({
     queryKey: ["teams", user?.id],
     queryFn: () => api<Team[]>("/teams"),
-    enabled: !!user,
+    enabled: false, // MPT-32 (Sprint 3)
   });
   const notificationQuery = useQuery({
     queryKey: ["notifications", user?.id],
